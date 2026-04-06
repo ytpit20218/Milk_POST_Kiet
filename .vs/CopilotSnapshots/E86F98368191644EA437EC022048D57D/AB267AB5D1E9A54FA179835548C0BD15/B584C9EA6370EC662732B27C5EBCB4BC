@@ -1,0 +1,26 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace MilkTeaPOS.Models;
+
+/// <summary>
+/// Physical tables in the shop with location and capacity
+/// </summary>
+public partial class Table
+{
+    public Guid Id { get; set; }
+
+    public string Name { get; set; } = null!;
+
+    public TableStatus? Status { get; set; }
+
+    public int? Capacity { get; set; }
+
+    public string? Location { get; set; }
+
+    public DateTime? CreatedAt { get; set; }
+
+    public DateTime? UpdatedAt { get; set; }
+
+    public virtual ICollection<Order> Orders { get; set; } = new List<Order>();
+}

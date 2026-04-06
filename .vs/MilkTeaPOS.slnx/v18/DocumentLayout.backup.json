@@ -1,0 +1,427 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\viewmodels\\toppingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:viewmodels\\toppingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\services\\toppingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:services\\toppingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmtoppings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmtoppings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmtoppings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmtoppings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmtoppings.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmtoppings.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\models\\tablestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:models\\tablestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\viewmodels\\tableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:viewmodels\\tableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\services\\tableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:services\\tableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmtables.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmtables.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmtables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmtables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\frmtables.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:frmtables.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|e:\\net\\congnghenet\\cuoiky\\milktea-pos\\models\\postgrescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C51394D2-0277-48FF-E131-BB16B4B51DAE}|MilkTeaPOS.csproj|solutionrelative:models\\postgrescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmTables.resx",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmTables.resx",
+              "RelativeDocumentMoniker": "frmTables.resx",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmTables.resx",
+              "RelativeToolTip": "frmTables.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-06T04:31:47.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmTables.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmTables.cs",
+              "RelativeDocumentMoniker": "frmTables.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmTables.cs",
+              "RelativeToolTip": "frmTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:31:36.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmTables.Designer.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmTables.Designer.cs",
+              "RelativeDocumentMoniker": "frmTables.Designer.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmTables.Designer.cs",
+              "RelativeToolTip": "frmTables.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:30:46.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TableService.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Services\\TableService.cs",
+              "RelativeDocumentMoniker": "Services\\TableService.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Services\\TableService.cs",
+              "RelativeToolTip": "Services\\TableService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:29:59.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TableViewModel.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\TableViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TableViewModel.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\TableViewModel.cs",
+              "RelativeToolTip": "ViewModels\\TableViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:29:42.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TableStatus.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Models\\TableStatus.cs",
+              "RelativeDocumentMoniker": "Models\\TableStatus.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Models\\TableStatus.cs",
+              "RelativeToolTip": "Models\\TableStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:29:36.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryViewModel.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\CategoryViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CategoryViewModel.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\CategoryViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:02:11.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductViewModel.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\ProductViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:02:05.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmProducts.cs [Design]",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmProducts.cs",
+              "RelativeDocumentMoniker": "frmProducts.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmProducts.cs [Design]",
+              "RelativeToolTip": "frmProducts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:00:04.084Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Table.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "Models\\Table.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Models\\Table.cs",
+              "RelativeToolTip": "Models\\Table.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAEBTwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:31:53.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PostgresContext.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Models\\PostgresContext.cs",
+              "RelativeDocumentMoniker": "Models\\PostgresContext.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Models\\PostgresContext.cs",
+              "RelativeToolTip": "Models\\PostgresContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:32:17.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:02:32.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ToppingViewModel.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\ToppingViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ToppingViewModel.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\ViewModels\\ToppingViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ToppingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:06:35.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ToppingService.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Services\\ToppingService.cs",
+              "RelativeDocumentMoniker": "Services\\ToppingService.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\Services\\ToppingService.cs",
+              "RelativeToolTip": "Services\\ToppingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:06:54.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmToppings.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmToppings.cs",
+              "RelativeDocumentMoniker": "frmToppings.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmToppings.cs",
+              "RelativeToolTip": "frmToppings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:07:38.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmToppings.Designer.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmToppings.Designer.cs",
+              "RelativeDocumentMoniker": "frmToppings.Designer.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmToppings.Designer.cs",
+              "RelativeToolTip": "frmToppings.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:08:23.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmToppings.resx",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmToppings.resx",
+              "RelativeDocumentMoniker": "frmToppings.resx",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmToppings.resx",
+              "RelativeToolTip": "frmToppings.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-04T10:08:34.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmCategories.cs [Design]",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmCategories.cs",
+              "RelativeDocumentMoniker": "frmCategories.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmCategories.cs [Design]",
+              "RelativeToolTip": "frmCategories.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:00:10.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmMain.cs",
+              "RelativeToolTip": "frmMain.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:53:01.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmProducts.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmProducts.cs",
+              "RelativeDocumentMoniker": "frmProducts.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmProducts.cs",
+              "RelativeToolTip": "frmProducts.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAIBJwFUCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:52:54.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmProducts.Designer.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmProducts.Designer.cs",
+              "RelativeDocumentMoniker": "frmProducts.Designer.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmProducts.Designer.cs",
+              "RelativeToolTip": "frmProducts.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:51:44.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:47:36.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmDashboard.cs",
+              "RelativeDocumentMoniker": "frmDashboard.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmDashboard.cs [Design]",
+              "RelativeToolTip": "frmDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:46:55.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmLogin.cs",
+              "RelativeToolTip": "frmLogin.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:05:16.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "E:\\Net\\CongNgheNet\\cuoiky\\MilkTEA-POS\\frmLogin.cs [Design]",
+              "RelativeToolTip": "frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:05:09.445Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
